@@ -19,26 +19,6 @@ function Toolstack() {
         <div className="tech-icons-text">Chrome</div>
       </Col>
 
-      {/* <Col xs={6} md={2} className="tech-icons">
-        <img src={git} alt="" className="tech-icon-images" />
-        <div className="tech-icons-text">Git</div>
-      </Col>
-
-      <Col xs={6} md={2} className="tech-icons">
-        <img src={github} alt="" className="tech-icon-images" />
-        <div className="tech-icons-text">GitHub</div>
-      </Col> */}
-
-      {/* <Col xs={6} md={2} className="tech-icons">
-        <img src={postman} alt="" className="tech-icon-images" />
-        <div className="tech-icons-text">Postman</div>
-      </Col> */}
-
-      {/* <Col xs={6} md={2} className="tech-icons">
-<img src={mongodb} alt="" className="tech-icon-images"/>
-<div className="tech-icons-text">MongoDB</div>
-</Col> */}
-
     </Row>
 
   );
